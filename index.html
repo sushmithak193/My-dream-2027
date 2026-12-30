@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7edf0">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>My Dream 2027</title>
+<style>
+:root{--ink:#3d3540;--muted:#827985;--pink:#e9c5ce;--rose:#a85f75;--cream:#fbf7f0;--lav:#e8e1f2;--sage:#e2eadf;--line:#eee6e8;--shadow:0 12px 35px rgba(83,58,72,.08)}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#fbf4f1,#f5f0f7 55%,#f8f6ef);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}
+.app{max-width:1180px;margin:auto;padding:22px 22px 90px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:15px;background:#ead0d7;display:grid;place-items:center;font-size:23px}.brand h1{font-family:Georgia,serif;font-size:24px;margin:0}.brand small{color:var(--muted)}.top-actions{display:flex;gap:8px;flex-wrap:wrap}.btn{padding:11px 15px;border-radius:13px;background:white;color:var(--ink);box-shadow:0 3px 12px #493a4510}.btn.primary{background:var(--rose);color:white}.btn.soft{background:#f0e5e9;color:#754858}.hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#ead1d8,#eee5f0 60%,#f2eadb);border-radius:25px;padding:28px 30px;margin-bottom:18px;box-shadow:var(--shadow)}.hero:after{content:"✧";position:absolute;right:40px;top:0;font-size:140px;color:#ffffff70}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:10px;font-weight:800;color:#765c68}.hero h2{font:clamp(28px,4vw,42px) Georgia,serif;margin:9px 0 8px;max-width:650px}.hero p{margin:0;color:#655966;max-width:620px;line-height:1.55}.quote{margin-top:17px;font:italic 15px Georgia,serif;color:#694e5a}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.stat,.panel{background:#ffffffc9;border:1px solid #fff;border-radius:19px;padding:17px;box-shadow:var(--shadow)}.stat span{display:block;color:var(--muted);font-size:12px}.stat strong{display:block;font:28px Georgia,serif;margin-top:7px}.stat em{font-style:normal;font-size:20px;margin-right:5px}.layout{display:grid;grid-template-columns:1.55fr .85fr;gap:16px}.panel h3{font:21px Georgia,serif;margin:0 0 13px}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.panel-head h3{margin:0}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}.tab{padding:9px 13px;border-radius:20px;background:#ffffffa8;color:#776d79;font-size:13px}.tab.active{background:#775767;color:white}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.toolbar input,.toolbar select,.field input,.field select,.field textarea{border:1px solid var(--line);background:#fff;border-radius:11px;padding:10px 12px;color:var(--ink);width:100%;outline-color:#c98da0}.toolbar input{flex:1;min-width:160px}.wish-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.wish{background:white;border:1px solid #f0e9eb;border-radius:17px;overflow:hidden;box-shadow:0 5px 18px #5039470a}.wish-img{height:125px;background:linear-gradient(135deg,#f2dfe3,#e9e4f2);display:grid;place-items:center;font-size:40px;overflow:hidden}.wish-img img{width:100%;height:100%;object-fit:cover}.wish-body{padding:13px}.wish-top{display:flex;justify-content:space-between;gap:8px}.wish h4{margin:0 0 5px;font-size:15px}.wish p{margin:0;color:var(--muted);font-size:12px;line-height:1.45}.chip{display:inline-block;border-radius:20px;padding:4px 8px;background:#f5edf0;color:#87586a;font-size:10px;margin:9px 4px 0 0}.chip.done{background:#e8f1e5;color:#54744e}.wish-actions{display:flex;gap:6px;margin-top:11px;flex-wrap:wrap}.mini{font-size:11px;padding:7px 9px;border-radius:9px;background:#f6f1f3;color:#685560}.mini.complete{background:#e7f0e4;color:#4d704a}.progress{height:8px;border-radius:20px;background:#eee9ed;overflow:hidden;margin:9px 0}.progress i{display:block;height:100%;background:linear-gradient(90deg,#b9798e,#8f779e);border-radius:20px}.empty{padding:30px;text-align:center;color:var(--muted);border:1px dashed #e6dce1;border-radius:15px}.empty b{display:block;font:20px Georgia,serif;color:var(--ink);margin:8px}.side-stack{display:grid;gap:16px}.category-list{display:grid;gap:9px}.cat-row{display:flex;justify-content:space-between;align-items:center;font-size:13px}.cat-name{display:flex;align-items:center;gap:8px}.dot{width:9px;height:9px;border-radius:50%;background:#c68a9c}.reminder{padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}.reminder:last-child{border:0}.reminder b{display:block;font-size:13px;margin-bottom:3px}.achievement{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.achievement:last-child{border:0}.medal{width:35px;height:35px;display:grid;place-items:center;border-radius:12px;background:#f3e8d9}.achievement b{font-size:13px}.achievement small{display:block;color:var(--muted);margin-top:3px}.vision-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.vision-tile{height:135px;border-radius:15px;position:relative;overflow:hidden;background:#eee4e8}.vision-tile img{width:100%;height:100%;object-fit:cover}.vision-tile span{position:absolute;bottom:0;left:0;right:0;padding:25px 9px 9px;background:linear-gradient(transparent,#0009);color:white;font-size:12px;font-weight:700}.modal-back{display:none;position:fixed;inset:0;background:#30263188;z-index:5;align-items:center;justify-content:center;padding:15px}.modal-back.show{display:flex}.modal{background:#fffaf9;border-radius:21px;padding:22px;width:min(560px,100%);max-height:92vh;overflow:auto;box-shadow:0 20px 80px #20152044}.modal h3{font:24px Georgia,serif;margin:0 0 15px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:grid;gap:6px;font-size:12px;color:#746a75}.field.full{grid-column:1/-1}.field textarea{min-height:75px;resize:vertical}.modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}.footer{text-align:center;color:#968b96;font-size:11px;margin:24px 0 0}.hide{display:none!important}
+@media(max-width:760px){.app{padding:15px 13px 85px}.top{align-items:flex-start}.brand h1{font-size:20px}.top-actions .btn{padding:9px 10px;font-size:12px}.hero{padding:22px}.hero:after{right:5px;font-size:90px}.stats{grid-template-columns:repeat(2,1fr);gap:9px}.stat{padding:13px}.stat strong{font-size:25px}.layout{grid-template-columns:1fr}.wish-grid{grid-template-columns:1fr 1fr}.wish-img{height:100px}.vision-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:390px){.wish-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+ <div class="brand"><div class="logo">✧</div><div><h1>My Dream 2027</h1><small>Dream it · Plan it · Achieve it</small></div></div>
+ <div class="top-actions"><button class="btn" id="exportBtn">↧ Backup</button><button class="btn" id="importBtn">↥ Restore</button><button class="btn primary" id="addBtn">＋ Add wish</button><input type="file" id="importFile" accept="application/json" class="hide"></div>
+</header>
+<section class="hero">
+ <div class="eyebrow">A little promise to yourself</div>
+ <h2>Your dreams deserve a place<br>on your everyday list.</h2>
+ <p>Collect the things you want to do, places you want to see, and moments you want to create. Every small step counts.</p>
+ <div class="quote" id="quote">“You are allowed to build a life you love.”</div>
+</section>
+<section class="stats">
+ <div class="stat"><span><em>🌷</em>Total wishes</span><strong id="total">0</strong></div>
+ <div class="stat"><span><em>🏆</em>Achieved</span><strong id="done">0</strong></div>
+ <div class="stat"><span><em>🌱</em>In progress</span><strong id="progressCount">0</strong></div>
+ <div class="stat"><span><em>✨</em>Completion</span><strong id="percent">0%</strong></div>
+</section>
+<div class="panel">
+ <div class="panel-head"><h3>My 2027 vision board</h3><button class="btn soft" id="visionAdd">＋ Add a photo</button></div>
+ <div class="vision-grid" id="visionGrid"><div class="empty" style="grid-column:1/-1">📷<b>Your dream wall starts here</b>Add photos to keep your goals in sight.</div></div>
+</div>
+<nav class="tabs">
+ <button class="tab active" data-filter="all">All wishes</button><button class="tab" data-filter="todo">Not started</button><button class="tab" data-filter="doing">In progress</button><button class="tab" data-filter="done">Completed</button>
+</nav>
+<div class="layout">
+ <main class="panel">
+  <div class="panel-head"><h3 id="listTitle">My wishlist</h3><span id="shownCount" style="font-size:12px;color:#887e89">0 items</span></div>
+  <div class="toolbar"><input id="search" placeholder="Search your wishes…"><select id="categoryFilter"><option value="all">All categories</option><option>Travel</option><option>Career</option><option>Finance</option><option>Health</option><option>Family</option><option>Personal Growth</option><option>Lifestyle</option><option>Other</option></select></div>
+  <div class="wish-grid" id="wishGrid"></div>
+ </main>
+ <aside class="side-stack">
+  <section class="panel"><h3>Goal categories</h3><div class="category-list" id="categoryList"></div></section>
+  <section class="panel"><h3>Upcoming reminders</h3><div id="reminderList"><div class="empty">No reminders yet. Add a wish with a reminder date.</div></div><p style="font-size:11px;color:#968b96;line-height:1.5">Allow notifications when prompted. Browser reminders work while this app is open; exact background delivery depends on how the app is hosted and installed.</p></section>
+  <section class="panel"><h3>Little wins ✨</h3><div id="achievementList"><div class="empty">Your achievements will appear here.</div></div></section>
+ </aside>
+</div>
+<div class="footer">Made with hope for your 2027 ✧ Your data stays in this browser unless you export a backup.</div>
+</div>
+
+<div class="modal-back" id="modalBack">
+ <div class="modal">
+  <h3 id="modalTitle">Add a wish ✨</h3>
+  <form id="wishForm">
+   <input type="hidden" id="wishId">
+   <div class="form-grid">
+    <label class="field full">Wish / goal title *<input id="title" required maxlength="90" placeholder="Example: Visit Japan"></label>
+    <label class="field full">A little more about it<textarea id="description" placeholder="Why does this matter to you?"></textarea></label>
+    <label class="field">Category<select id="category"><option>Travel</option><option>Career</option><option>Finance</option><option>Health</option><option>Family</option><option>Personal Growth</option><option>Lifestyle</option><option>Other</option></select></label>
+    <label class="field">Priority<select id="priority"><option>High</option><option selected>Medium</option><option>Low</option></select></label>
+    <label class="field">Target date<input id="targetDate" type="date"></label>
+    <label class="field">Reminder date & time<input id="reminderAt" type="datetime-local"></label>
+    <label class="field">Status<select id="status"><option value="todo">Not started</option><option value="doing">In progress</option><option value="done">Completed</option></select></label>
+    <label class="field">Photo (optional)<input id="photo" type="file" accept="image/*"></label>
+   </div>
+   <div class="modal-actions"><button type="button" class="btn" id="cancelBtn">Cancel</button><button class="btn primary" type="submit">Save wish</button></div>
+  </form>
+ </div>
+</div>
+<script>
+const KEY='myDream2027.v1';
+let wishes=load(),filter='all',photoData='';
+const quotes=["You are allowed to build a life you love.","Small steps every day become beautiful milestones.","Your future self is cheering for you.","Dreams grow when you give them a date and a first step.","Progress, not perfection. Keep going.","Make room for the things that make you feel alive."];
+document.getElementById('quote').textContent='“'+quotes[new Date().getDate()%quotes.length]+'”';
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return []}}
+function save(){localStorage.setItem(KEY,JSON.stringify(wishes));render()}
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function dateFmt(v){if(!v)return 'No date';return new Date(v+'T00:00:00').toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'})}
+function render(){
+ const total=wishes.length,done=wishes.filter(w=>w.status==='done').length,doing=wishes.filter(w=>w.status==='doing').length;
+ document.getElementById('total').textContent=total;document.getElementById('done').textContent=done;document.getElementById('progressCount').textContent=doing;document.getElementById('percent').textContent=(total?Math.round(done/total*100):0)+'%';
+ const q=document.getElementById('search').value.toLowerCase(),cat=document.getElementById('categoryFilter').value;
+ const filtered=wishes.filter(w=>(filter==='all'||w.status===filter)&& (cat==='all'||w.category===cat)&&(`${w.title} ${w.description} ${w.category}`.toLowerCase().includes(q)));
+ document.getElementById('shownCount').textContent=filtered.length+' items';
+ document.getElementById('listTitle').textContent=filter==='done'?'Achievements':filter==='todo'?'Not started':filter==='doing'?'In progress':'My wishlist';
+ const grid=document.getElementById('wishGrid');
+ grid.innerHTML=filtered.length?filtered.map(w=>`<article class="wish"><div class="wish-img">${w.photo?`<img src="${w.photo}" alt="">`:categoryEmoji(w.category)}</div><div class="wish-body"><div class="wish-top"><div><h4>${esc(w.title)}</h4><p>${esc(w.description||'A dream worth working towards.')}</p></div></div><span class="chip">${esc(w.category)}</span><span class="chip">${esc(w.priority)} priority</span><span class="chip ${w.status==='done'?'done':''}">${w.status==='done'?'Completed':w.status==='doing'?'In progress':'Not started'}</span><p style="margin-top:8px">Target: ${dateFmt(w.targetDate)}</p><div class="wish-actions">${w.status!=='done'?`<button class="mini complete" onclick="markDone('${w.id}')">✓ Complete</button>`:''}<button class="mini" onclick="editWish('${w.id}')">Edit</button><button class="mini" onclick="deleteWish('${w.id}')">Delete</button></div></div></article>`).join(''):'<div class="empty" style="grid-column:1/-1">🌸<b>No wishes here yet</b>Add your first dream and give it a place to grow.</div>';
+ const cats=['Travel','Career','Finance','Health','Family','Personal Growth','Lifestyle','Other'];
+ document.getElementById('categoryList').innerHTML=cats.map(c=>`<div class="cat-row"><span class="cat-name"><i class="dot"></i>${c}</span><b>${wishes.filter(w=>w.category===c).length}</b></div>`).join('');
+ const upcoming=wishes.filter(w=>w.reminderAt&&w.status!=='done').sort((a,b)=>a.reminderAt.localeCompare(b.reminderAt)).slice(0,5);
+ document.getElementById('reminderList').innerHTML=upcoming.length?upcoming.map(w=>`<div class="reminder"><b>${esc(w.title)}</b>${new Date(w.reminderAt).toLocaleString()}</div>`).join(''):'<div class="empty">No reminders yet. Add a wish with a reminder date.</div>';
+ const wins=wishes.filter(w=>w.status==='done').sort((a,b)=>(b.completedAt||'').localeCompare(a.completedAt||'')).slice(0,5);
+ document.getElementById('achievementList').innerHTML=wins.length?wins.map(w=>`<div class="achievement"><div class="medal">🏅</div><div><b>${esc(w.title)}</b><small>Achieved ${w.completedAt?new Date(w.completedAt).toLocaleDateString():'—'}</small></div></div>`).join(''):'<div class="empty">Your achievements will appear here.</div>';
+ const photos=wishes.filter(w=>w.photo);
+ document.getElementById('visionGrid').innerHTML=photos.length?photos.slice(0,9).map(w=>`<div class="vision-tile"><img src="${w.photo}" alt=""><span>${esc(w.title)}</span></div>`).join(''):'<div class="empty" style="grid-column:1/-1">📷<b>Your dream wall starts here</b>Add a wish with a photo to see it here.</div>';
+}
+function categoryEmoji(c){return ({Travel:'✈️',Career:'💼',Finance:'💰',Health:'🌿',Family:'🏡','Personal Growth':'📚',Lifestyle:'🌸',Other:'✨'})[c]||'✨'}
+function openModal(w){document.getElementById('wishForm').reset();document.getElementById('wishId').value=w?.id||'';document.getElementById('modalTitle').textContent=w?'Edit your wish':'Add a wish ✨';photoData=w?.photo||'';['title','description','category','priority','targetDate','reminderAt','status'].forEach(k=>{const el=document.getElementById(k);if(w)el.value=w[k]??(k==='status'?'todo':'');else if(k==='status')el.value='todo';else if(k==='category')el.value='Travel';else if(k==='priority')el.value='Medium'});document.getElementById('modalBack').classList.add('show')}
+function closeModal(){document.getElementById('modalBack').classList.remove('show')}
+document.getElementById('addBtn').onclick=()=>openModal();document.getElementById('visionAdd').onclick=()=>openModal();document.getElementById('cancelBtn').onclick=closeModal;
+document.getElementById('photo').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>photoData=r.result;r.readAsDataURL(f)});
+document.getElementById('wishForm').onsubmit=e=>{e.preventDefault();const id=document.getElementById('wishId').value||crypto.randomUUID();const old=wishes.find(w=>w.id===id);const status=document.getElementById('status').value;const w={id,title:document.getElementById('title').value.trim(),description:document.getElementById('description').value.trim(),category:document.getElementById('category').value,priority:document.getElementById('priority').value,targetDate:document.getElementById('targetDate').value,reminderAt:document.getElementById('reminderAt').value,status,photo:photoData,completedAt:status==='done'?(old?.completedAt||new Date().toISOString()):''};if(old)wishes=wishes.map(x=>x.id===id?w:x);else wishes.unshift(w);save();closeModal();checkReminders()};
+window.editWish=id=>openModal(wishes.find(w=>w.id===id));window.deleteWish=id=>{if(confirm('Delete this wish?')){wishes=wishes.filter(w=>w.id!==id);save()}};
+window.markDone=id=>{const w=wishes.find(x=>x.id===id);if(w){w.status='done';w.completedAt=new Date().toISOString();save()}};
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;render()});
+document.getElementById('search').oninput=render;document.getElementById('categoryFilter').onchange=render;
+document.getElementById('exportBtn').onclick=()=>{const blob=new Blob([JSON.stringify(wishes,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='my-dream-2027-backup.json';a.click();URL.revokeObjectURL(a.href)};
+document.getElementById('importBtn').onclick=()=>document.getElementById('importFile').click();
+document.getElementById('importFile').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const data=JSON.parse(r.result);if(!Array.isArray(data))throw Error();if(confirm('Replace your current wishes with this backup?')){wishes=data;save()}}catch(err){alert('This backup file is not valid.')}};r.readAsText(f);e.target.value=''};
+async function checkReminders(){const now=Date.now();const sent=JSON.parse(localStorage.getItem(KEY+'.sent')||'{}');const due=wishes.filter(w=>w.reminderAt&&w.status!=='done'&&new Date(w.reminderAt).getTime()<=now&&!sent[w.id]);if(!due.length)return;if('Notification'in window){let perm=Notification.permission;if(perm==='default')perm=await Notification.requestPermission();if(perm==='granted'){due.forEach(w=>{new Notification('A little reminder for your dream ✨',{body:w.title,tag:w.id});sent[w.id]=true});localStorage.setItem(KEY+'.sent',JSON.stringify(sent))}}}
+if('Notification'in window&&Notification.permission==='default'){setTimeout(()=>{},0)}
+setInterval(checkReminders,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkReminders()});
+render();
+</script>
+<script>if("serviceWorker" in navigator && location.protocol.startsWith("http")){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}</script>
+</body>
+</html>
